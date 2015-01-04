@@ -1,10 +1,10 @@
 #pragma once
-#include "weaponcustompistol.h"
+#include "weaponcustomauto.h"
 
 class CWeaponPistol :
-	public CWeaponCustomPistol
+	public CWeaponAutoPistol
 {
-	typedef CWeaponCustomPistol inherited;
+	typedef CWeaponAutoPistol inherited;
 public:
 					CWeaponPistol	();
 	virtual			~CWeaponPistol	();
