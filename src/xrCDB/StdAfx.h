@@ -55,7 +55,7 @@ IC void cdelete(T*& ptr)
 }
 
 #define ENGINE_API
-#include "opcode.h"
+#include "OPCODE/Opcode.h"
 
 // TODO: reference additional headers your program requires here
 
