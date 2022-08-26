@@ -272,7 +272,7 @@ typedef dirent DirEntryType;
 #else
 #define itoa(...) do { static_assert(false, "SDL_stdinc.h is missing"); } while (false)
 #define _itoa_s(...) do { static_assert(false, "SDL_stdinc.h is missing"); } while (false)
-#endif // _DEBUG
+#endif
 
 #define _stricmp stricmp
 #define strcmpi stricmp
