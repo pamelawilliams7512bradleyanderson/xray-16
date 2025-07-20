@@ -85,7 +85,10 @@
 		<text>Качество намокания</text>
 	</string>
 	<string id="ui_mm_fov">
-		<text>Поле зрения</text>
+		<text>Угол обзора</text>
+	</string>
+	<string id="ui_mm_hud_fov">
+		<text>Угол обзора HUD</text>
 	</string>
 	<string id="ui_mm_localization">
 		<text>Язык</text>
@@ -141,6 +144,9 @@
 	<string id="ui_mm_color_grading_warm">
 		<text>тёплая</text>
 	</string>
+	<string id="cze">
+    	<text>Чешский (Czech)</text>
+	</string>
 	<string id="eng">
 		<text>Английский (English)</text>
 	</string>
@@ -152,6 +158,9 @@
 	</string>
 	<string id="ita">
 		<text>Итальянский (Italian)</text>
+	</string>
+	<string id="jpn">
+    	<text>Японский (Japanese)</text>
 	</string>
 	<string id="pol">
 		<text>Польский (Polish)</text>
